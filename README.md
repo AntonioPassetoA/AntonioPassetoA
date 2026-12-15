@@ -1,6 +1,8 @@
 # Olá, eu sou o Antonio Passeto 👋
 
-Desenvolvedor **Full Stack** (Node.js · TypeScript · React · Next.js), estudante na **UTFPR**.
+Desenvolvedor **Full Stack** (Node.js · TypeScript · React · Next.js), formado em Análise e Desenvolvimento de Sistemas pela **UTFPR**.
+
+🌐 **Portfólio:** [antoniopassetoa.github.io](https://antoniopassetoa.github.io)
 Construo sistemas web completos, do banco de dados ao deploy, e vários deles já estão em uso por clientes reais.
 
 ### 🛠️ Stack
@@ -35,4 +37,5 @@ Construo sistemas web completos, do banco de dados ao deploy, e vários deles j�
 - Deploy em VPS (Nginx, PM2, Docker) e Vercel
 
 ### 📫 Contato
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/antonio-augusto-polizel-passeto)
+[![Portfólio](https://img.shields.io/badge/Portfólio-22D3EE?style=flat-square&logo=githubpages&logoColor=black)](https://antoniopassetoa.github.io)
